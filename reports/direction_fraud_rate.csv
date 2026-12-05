@@ -1,0 +1,3 @@
+transaction_direction,Total,Fraud_Count,Fraud_Rate
+Credit,69258,526,0.7594790493516994
+Debit,84728,685,0.8084694551978096
