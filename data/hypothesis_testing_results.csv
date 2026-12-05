@@ -1,0 +1,2 @@
+test,chi_square_statistic,p_value,degrees_of_freedom,significance_level,cramers_v,decision,conclusion,minimum_expected_frequency
+Chi-Square Test of Independence,5.888805388486096,0.3171894700773072,5,0.05,0.006184049855681168,Fail to reject H0,There is insufficient statistical evidence of an association between transaction amount category and fraud occurrence.,14.501863805800527

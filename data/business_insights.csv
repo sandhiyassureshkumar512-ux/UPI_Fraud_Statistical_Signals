@@ -1,0 +1,4 @@
+insight,transaction_count,fraud_count,fraud_percentage,business_recommendation
+Overall Fraud,153986,1211,0.786435130466406,Monitor fraud trends and strengthen transaction monitoring.
+High Amount Transactions,7700,59,0.7662337662337662,Apply additional verification to unusually large payments.
+Night Transactions,38334,295,0.7695518338811499,Monitor unusual late-night payment activity.

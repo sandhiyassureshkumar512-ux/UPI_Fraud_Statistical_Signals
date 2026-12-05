@@ -1,0 +1,7 @@
+area,recommendation
+Transaction Monitoring,Monitor unusual transaction patterns continuously.
+High Value Payments,Use additional verification for unusual high-value transfers.
+Night Transactions,Flag unusual late-night activity for further review.
+Customer Monitoring,Review repeated fraud-labelled transactions associated with customers.
+Device Monitoring,Collect device identifiers in future datasets to analyze device changes.
+Account Age,Collect account creation dates to analyze new-account payment risks.

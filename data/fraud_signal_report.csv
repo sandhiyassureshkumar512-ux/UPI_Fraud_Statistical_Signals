@@ -1,0 +1,6 @@
+signal,transaction_count,fraud_count,fraud_percentage,status,severity
+High Value Transactions,7700,59,0.7662337662337662,Analyzed,Medium
+Rapid Transaction Bursts,1122,6,0.53475935828877,Analyzed,Low
+Late Night Transactions,38334,295,0.7695518338811499,Analyzed,High
+Multiple Device Changes,0,0,0.0,Unavailable,Not evaluated
+New Account Large Payments,0,0,0.0,Unavailable,Not evaluated
